@@ -4,18 +4,35 @@
       <script src="https://cdn.jsdelivr.net/pyodide/v0.29.0/full/pyodide.js"></script>
   </head>
   <body>
-    Pyodide test page <br>
-    Open your browser console to see Pyodide output
-    <script type="text/javascript">
-      async function main(){
-        let pyodide = await loadPyodide();
-        console.log(pyodide.runPython(`
-            import sys
-            sys.version
-        `));
-        pyodide.runPython("print(1 + 2)");
-      }
-      main();
-    </script>
+    <h1>Create PDF</h1>
+    <form id="pdfForm">
+	    <label>Title:</label><br />
+	    <input id="title" type="text" size="50"></input>
+	    	    
+	    <br/><br/>
+
+            <label>Logo:</label><br/>
+	    TODO
+
+	    <br/><br/>
+
+	    <label>Tournament type:</label><br />
+	    <select name="type" id="type">
+		    <option value="singles">Singles</option>
+		    <option value="doubles">Doubles</option>
+		    <option value="stjacobs">St. Jacob's Doubles</option>
+	    </select>
+
+	    <br/><br/>
+
+	    <label>Names:</label><br />
+	    <textarea id="textInput" rows="12" cols="50"></textarea>
+
+	    <br/><br/>
+
+	    <button type="submit">Generate PDF</button>
+	    <p><a id="downloadLink" style="display:none;">Download PDF</a></p>
+    </form>
+    <script src="script.js"></script>
   </body>
 </html>
