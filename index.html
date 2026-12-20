@@ -6,33 +6,42 @@
   <body>
     <h1>Create PDF</h1>
     <form id="pdfForm">
-	    <label>Title:</label><br />
-	    <input id="title" type="text" size="50"></input>
-	    	    
-	    <br/><br/>
+      <label>Title:</label><br />
+      <input id="title" type="text" size="50"></input>
+            
+      <br/><br/>
 
             <label>Logo:</label><br/>
-	    TODO
+      TODO
 
-	    <br/><br/>
+      <br/><br/>
 
-	    <label>Tournament type:</label><br />
-	    <select name="type" id="type">
-		    <option value="singles">Singles</option>
-		    <option value="doubles">Doubles</option>
-		    <option value="stjacobs">St. Jacob's Doubles</option>
-	    </select>
+      <label>Tournament type:</label><br />
+      <select name="type" id="type">
+        <option value="singles">Singles</option>
+        <option value="doubles">Doubles</option>
+        <option value="stjacobs">St. Jacob's Doubles</option>
+      </select>
 
-	    <br/><br/>
+      <br/><br/>
 
-	    <label>Names:</label><br />
-	    <textarea id="textInput" rows="12" cols="50"></textarea>
+      <label>Names:</label><br />
+      <textarea id="textInput" rows="12" cols="50"></textarea>
 
-	    <br/><br/>
+      <br/><br/>
 
-	    <button type="submit">Generate PDF</button>
-	    <p><a id="downloadLink" style="display:none;">Download PDF</a></p>
+      <button type="submit">Generate PDF</button>
+      <p><a id="downloadLink" style="display:none;">Download PDF</a></p>
     </form>
     <script src="script.js"></script>
+    <iframe
+      id="inlineView"
+      title="Document PDF preview"
+      width="630"
+      height="991"
+      loading="lazy"
+      style="border: 0;"
+      style="display:none"
+    ></iframe>
   </body>
 </html>

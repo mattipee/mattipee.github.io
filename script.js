@@ -141,4 +141,8 @@ data
 	link.download = "output.pdf";
 	link.style.display = "inline";
 	link.textContent = "Download PDF";
+
+	const inline = document.getElementById("inlineView");
+	inline.src = url;
+	inline.style.display = "inline";
 });
